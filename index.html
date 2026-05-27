@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Online Code Editor</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Online Code Editor</h1>
+
+        <select id="language">
+
+            <option value="python">
+                Python
+            </option>
+
+            <option value="javascript">
+                JavaScript
+            </option>
+
+        </select>
+
+        <div class="editor-box">
+
+            <textarea id="editor"
+                placeholder="Write your code here..."></textarea>
+
+            <pre id="output">Output will appear here...</pre>
+
+            <textarea
+                id="userInput"
+                placeholder="Enter program input here...">
+            </textarea>
+
+        </div>
+
+        <div class="buttons">
+
+            <button type="button" onclick="runCode(event)">
+            RUN
+            </button>
+
+        <button type="button" onclick="clearCode(event)">
+            CLEAR
+        </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
